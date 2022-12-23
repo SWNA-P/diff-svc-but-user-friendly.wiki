@@ -32,7 +32,15 @@ Not everything might install correctly, Ima fix webrtcvad to  webrtcvad-wheels a
 
 Now might be a good time to restart your computer, because if you don’t Scipy won’t work (which is one of the main dependencies) and you’ll struggle hours like me lmao
 
-ONCE SCIPY IS BEING A PAIN IN THE ASS you can finally start training!
+ONCE SCIPY IS BEING A PAIN IN THE ASS you can finally start pre-training!
+
+(Whoever I put y-n put the name you want for your model (NO SPACES!! Spaces=broken)
+
+Put your raw voice data (wav or ogg) into the data/raw/y-n/
+
+Depending on how much data you have it’ll be better, but you’re gonna need to split the files if they’re too long (or big in size)
+
+For time splitting, you can use batch music file splitter, I’ll link to it in a second 
 
 Use TrainGPU.bat to use GPU
 
