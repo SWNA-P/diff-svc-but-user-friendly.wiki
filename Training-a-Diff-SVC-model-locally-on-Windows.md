@@ -11,10 +11,10 @@ Open Command line from the Diff-SVC folder you just downloaded (by going into th
 
 Once that’s open, Install torch by using PIP:
 
-#CPU training 
+# CPU training 
 `pip install torch torchvision torchaudio`
 
-#If you want GPU (CUDA compatible) support 
+# If you want GPU (CUDA compatible) support 
 
 `pip install torch torchvision torchaudio --extra-index-url https://download.pytorch.org/whl/cu117` 
 
