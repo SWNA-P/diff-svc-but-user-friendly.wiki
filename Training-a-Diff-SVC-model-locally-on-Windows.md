@@ -11,4 +11,22 @@ Open Command line from the Diff-SVC folder you just downloaded (by going into th
 
 Once that’s open, Install torch by using PIP:
 
+#CPU training 
 `pip install torch torchvision torchaudio`
+
+#If you want GPU (CUDA compatible) support 
+
+`pip install torch torchvision torchaudio --extra-index-url https://download.pytorch.org/whl/cu117` 
+
+You need to do this separate from the requirements.txt since installing it from there is broken at the moment…
+
+Once that’s done, do:
+
+`pip install -r requirements.txt`
+
+(Honestly if you don’t want everything you can replace requirements.txt to requirements_short.txt, however you should probs install all of the things for training, just in case)
+
+Now might be a good time to restart your computer, because if you don’t Scipy won’t work (which is one of the main dependencies) and you’ll struggle hours like me lmao
+
+
+
