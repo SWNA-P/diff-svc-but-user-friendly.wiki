@@ -1,3 +1,4 @@
+This isn’t done I’ll finish it in a sec 
 
 ## Hiiii! You’re probs here because Google Colab sucks ass and you wanna train overnight (which is a good idea)
 
