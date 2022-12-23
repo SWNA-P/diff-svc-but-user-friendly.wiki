@@ -36,6 +36,7 @@ ONCE SCIPY IS BEING A PAIN IN THE ASS you can finally start training!
 
 Use TrainGPU.bat to use GPU
 
-Use TrainCPU.bat to train with CPU (which is like, hella slow, but it gets the job done. My Nvidia 1050ti is too shit apparently lmaoo)
+Use TrainCPU.bat to train with CPU 
+(which is like, hella slow, but it gets the job done. My Nvidia 1050ti is too shit apparently lmaoo)
 
 
