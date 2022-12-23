@@ -39,4 +39,4 @@ Use TrainGPU.bat to use GPU
 Use TrainCPU.bat to train with CPU 
 (which is like, hella slow, but it gets the job done. My Nvidia 1050ti is too shit apparently lmaoo)
 
-
+I’ll add possible problems in a second…
