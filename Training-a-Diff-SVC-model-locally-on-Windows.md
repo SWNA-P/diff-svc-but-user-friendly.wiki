@@ -32,4 +32,10 @@ Not everything might install correctly, Ima fix webrtcvad to  webrtcvad-wheels a
 
 Now might be a good time to restart your computer, because if you don’t Scipy won’t work (which is one of the main dependencies) and you’ll struggle hours like me lmao
 
-ONCE SCIPY IS BEING A PAIN IN THE ASS you can finally start training
+ONCE SCIPY IS BEING A PAIN IN THE ASS you can finally start training!
+
+Use TrainGPU.bat to use GPU
+
+Use TrainCPU.bat to train with CPU (which is like, hella slow, but it gets the job done. My Nvidia 1050ti is too shit apparently lmaoo)
+
+
