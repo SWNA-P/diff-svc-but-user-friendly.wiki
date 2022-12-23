@@ -28,7 +28,8 @@ Once that’s done, do:
 `pip install -r requirements.txt`
 
 (Honestly if you don’t want everything you can replace requirements.txt to requirements_short.txt, however you should probs install all of the things for training, just in case)
+Not everything might install correctly, Ima fix webrtcvad to  webrtcvad-wheels and remove broken torch once I get back to my computer lmfao so you don’t have to
 
 Now might be a good time to restart your computer, because if you don’t Scipy won’t work (which is one of the main dependencies) and you’ll struggle hours like me lmao
 
-
+ONCE SCIPY IS BEING A PAIN IN THE ASS you can finally start training
