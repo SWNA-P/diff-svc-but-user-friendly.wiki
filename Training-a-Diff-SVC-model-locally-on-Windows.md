@@ -43,9 +43,19 @@ Depending on how much data you have it’ll be better, but you’re gonna need t
 
 For time splitting, you can use batch music file splitter, I’ll link to it in a second 
 
+## woo training!
+
 Use TrainGPU.bat to use GPU
 
 Use TrainCPU.bat to train with CPU 
 (which is like, hella slow, but it gets the job done. My Nvidia 1050ti is too shit apparently lmaoo)
 
-I’ll add possible problems in a second…
+## Possible problems!
+
+Problem: _ufuncs import error: 1% is not a valid win32 application
+
+Solution: Restart your computer (annoying I know lmao). Scipy needs something that's being locked by windows. 
+
+Problem: checkpoints\\config.json not found
+
+solution: Honestly idk how this happens, but I think deleting everything python related, reinstalling it all, and trying again might work. I'm doing that rn at least...
